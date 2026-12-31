@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>CalfaGames - Proyectos</title>
+        <link rel="icon" href="multimedia/logo-oscuro.png">
+        <script>try{if(localStorage.getItem("tema")==="claro")document.documentElement.classList.add("claro")}catch(e){}</script>
+        <!-- 
+        DOCUMENTATION:
+        Grid System: https://getbootstrap.com/docs/5.3/layout/grid/
+        Carrusel Import: https://swiperjs.com/get-started#use-swiper-from-cdn
+        Carrusel System: https://swiperjs.com/swiper-api -->
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <!-- BOOTSTRAP -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <!-- load styles -->
+        <link rel="stylesheet" href="css/animation-styles.css">
+        <link rel="stylesheet" href="css/style.css">
+
+        <!-- Iconos -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        
+        <!-- Swiper -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+        <!-- Aniamtion library -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Draggable.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+        <!-- load js -->
+        <script src="js/topbar-animation.js" defer></script>
+        <script src="js/carrusel.js" defer></script>
+        <script src="js/animations.js" defer></script>
+
+    </head>
+    <!-- Cuerpo de la web -->
+    <body>
+
+        <!-- cursor -->
+        <div id="cur-dot"></div>
+        <div id="cur-ring"></div>
+
+        <img id="fondo" src="multimedia/Fondo-web.png">
+        <!-- Encabezado -->
+        <header>
+            <div class="contenedor">
+                <img class="solo-oscuro" src="multimedia/header-oscuro.svg"><img class="solo-claro" src="multimedia/header-claro.svg">
+                <div class="glass polygon"></div>
+            </div>
+        </header>
+
+        <!-- La barra ahora vive aquí en el flujo del documento -->
+        <nav class="barra-sticky blur has-menu">
+            <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <a href="index.html"><img class="logo solo-oscuro" src="multimedia/logo-oscuro.png" alt="CalfaGames"><img class="logo solo-claro" src="multimedia/logo-claro.png" alt="CalfaGames"></a>
+            <a href="#">Proyectos</a>
+            <a href="equipo.html">Sobre nosotros</a>
+            <a href="sobre-el-proyecto.html">Sobre el proyecto</a>
+            <div>
+                <a target="_blank" href="https://www.tiktok.com/@calfagames?_t=8oVLF5cfke1&_r=1"><i class="fab fa-tiktok"></i></a>
+                <a target="_blank" href="https://www.instagram.com/calfagames/"><i class="fab fa-instagram"></i></a>
+            </div>
+            <a class="lenguaje" href="#"><img src="multimedia/Bandera.svg"><i class="fas fa-chevron-down"></i></a>
+            <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><i class="fas fa-sun"></i></button>
+        </nav>
+
+        <main>
+            <div class="animated-container">
+                <div class="flip-grid">
+                    <h1>Nuestros proyectos</h1>
+                    <br>
+                    <h3>Videojuegos</h3>
+                    <hr>
+                    <section id="grid-flip3d">
+                        <a href="urbex-simulator.html" class="fp-wrap">
+                            <div class="fp-inner">
+                                <div class="fp-front a">
+                                    <div class="state ">En desarrollo - Versión Alpha disponible</div>
+                                </div>
+                            </div>
+                            <div class="description">
+                                <h2>Urbex Simulator</h2>
+                                <p>Urbex Simulator es un juego de exploración urbana sigilosa. Deberás investigar lugares abandonados, recolectar figuras y hojas de un diario sin robar ni ser detectado por guardias, cámaras u okupas.</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="fp-wrap">
+                            <div class="fp-inner">
+                                <div class="fp-front b"></div>
+                                <div class="state ">Detenido</div>
+                            </div>
+                            <div class="description">
+                                <h2>The Town</h2>
+                                <p>The Town es una aventura de acción y supervivencia postapocalíptica. En 2058, tras una pandemia mutante, deberás gestionar recursos, combatir infectados y reconstruir tu pueblo y protegerlo de cualquier amenaza.</p>
+                            </div>
+                        </a>
+                        
+                        <a href="3d-projects.html" class="fp-wrap">
+                            <div class="fp-inner">
+                                <div class="fp-front c"></div>
+                                <div class="state ">Imposible de realizar</div>
+                            </div>
+                            <div class="description">
+                                <h2>Ântalör</h2>
+                                <p>Antalor es un RPG de aventura y mundo abierto. Lidera la gran alianza de cuatro reinos para resistir la invasión y derrotar definitivamente al poderoso ejército militar de Eölûndör.</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="fp-wrap">
+                            <div class="fp-inner">
+                                <div class="fp-front d"></div>
+                                <div class="state ">Detenido</div>
+                            </div>
+                            <div class="description">
+                                <h2>Ghetto</h2>
+                                <p>Ghetto es un videojuego que fusiona misterio conspirativo, una atmósfera de terror con banda sonora tensa y desafiantes acertijos intelectuales que deberás resolver para descubrir la verdad familiar.</p>
+                            </div>
+                        </a>
+                    </section>
+                    <br>
+                    <br>
+                    <br>
+                    <br>
+                    <br>
+                    <h3>Otros proyectos</h3>
+                    <hr>
+                    <section id="grid-flip3d">
+                        <a href="#" class="fp-wrap">
+                            <div class="fp-inner">
+                                <div class="fp-front e"></div>
+                            </div>
+                            <div class="description">
+                                <h2>Diseños 3D</h2>
+                                <p>En este apartado pordas ver todos los diseños, renders y modelos 3D de CalfaGames</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.youtube.com/@CalfaFilms" target="_blank" class="fp-wrap">
+                            <div class="fp-inner">
+                                <div class="fp-front f"></div>
+                            </div>
+                            <div class="description">
+                                <h2 class="orange">CalfaFilms</h2>
+                                <p>Conoce todos los cortometrajes, películas y experiencias audiovisuales de CalfaFilms</p>
+                            </div>
+                        </a>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </body>
+
+    <!-- Pie de pagina -->
+    <footer>
+        <div class="footer-container">
+        <h3>Stay foolish, stay hungry</h3>
+        <p>· ALBERT MARISTANY BORGE ·</p>
+        <div class="wrapper">
+            <a href="https://www.instagram.com/calfagames?igsh=YmxkN291bm81a2Zx" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@calfagames?_t=ZN-8yA2PRjWYWU&_r=1" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://discord.gg/6t7SxFpmcR" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-discord"></i></a>
+            <a href="#" class="icon confirm-exit"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        </div>
+    </footer>
+</html>

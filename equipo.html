@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>CalfaGames - Equipo</title>
+        <link rel="icon" href="multimedia/logo-oscuro.png">
+        <script>try{if(localStorage.getItem("tema")==="claro")document.documentElement.classList.add("claro")}catch(e){}</script>
+        <!-- 
+        DOCUMENTATION:
+        Grid System: https://getbootstrap.com/docs/5.3/layout/grid/
+        Carrusel Import: https://swiperjs.com/get-started#use-swiper-from-cdn
+        Carrusel System: https://swiperjs.com/swiper-api -->
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <!-- BOOTSTRAP -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <!-- load styles -->
+        <link rel="stylesheet" href="css/animation-styles.css">
+        <link rel="stylesheet" href="css/style.css">
+
+        <!-- Iconos -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        
+        <!-- Swiper -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+        <!-- Aniamtion library -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Draggable.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+        <!-- load js -->
+        <script src="js/topbar-animation.js" defer></script>
+        <script src="js/carrusel.js" defer></script>
+        <script src="js/animations.js" defer></script>
+    </head>
+    <body>
+
+        <!-- cursor -->
+        <div id="cur-dot"></div>
+        <div id="cur-ring"></div>
+
+        <img id="fondo" src="multimedia/Fondo-web.png">
+
+        <!-- Encabezado -->
+        <header>
+            <div class="contenedor">
+                <img class="solo-oscuro" src="multimedia/header-oscuro.svg"><img class="solo-claro" src="multimedia/header-claro.svg">
+                <div class="glass polygon"></div>
+            </div>
+        </header>
+
+        <!-- La barra ahora vive aquí en el flujo del documento -->
+        <nav class="barra-sticky blur has-menu">
+            <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <a href="index.html"><img class="logo solo-oscuro" src="multimedia/logo-oscuro.png" alt="CalfaGames"><img class="logo solo-claro" src="multimedia/logo-claro.png" alt="CalfaGames"></a>
+            <a href="juegos.html">Proyectos</a>
+            <a href="#">Sobre nosotros</a>
+            <a href="sobre-el-proyecto.html">Sobre el proyecto</a>
+            <div>
+                <a target="_blank" href="https://www.tiktok.com/@calfagames?_t=8oVLF5cfke1&_r=1"><i class="fab fa-tiktok"></i></a>
+                <a target="_blank" href="https://www.instagram.com/calfagames/"><i class="fab fa-instagram"></i></a>
+            </div>
+            <a class="lenguaje" href="#"><img src="multimedia/Bandera.svg"><i class="fas fa-chevron-down"></i></a>
+            <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><i class="fas fa-sun"></i></button>
+        </nav>
+
+        <main class="nosotros">
+<section id="team">
+<h1>Sobre nosotros</h1>
+<p class="intro">Somos Arnau y Diego, los dos jóvenes detrás de CalfaGames. Compartimos una pasión, crear, y queremos convertir nuestras ideas en videojuegos con la mayor calidad que nuestros recursos permitan.</p>
+<div class="equipo">
+<article class="persona glass"><img src="multimedia/equipo-user-arnau.png" alt="Arnau Parés Vicente"><h3>Arnau Parés Vicente</h3><p class="cargo">Fundador, líder y director informático</p><p>Desde pequeño ha tenido pasión por crear y mentalidad de ingeniero. Aprendió programación y diseño 3D de forma autodidacta, estudia Sistemas Microinformáticos y Redes y aspira a dedicarse profesionalmente a los videojuegos.</p><a class="info-btn blur" href="https://www.instagram.com/arnau_3d_art/" target="_blank">@arnau_3d_art</a></article>
+<article class="persona glass"><img src="multimedia/equipo-user-diego.png" alt="Diego Escamilla López"><h3>Diego Escamilla López</h3><p class="cargo">Cofundador y director comunicativo</p><p>Creativo y escritor, es el principal creador de las historias y proyectos de CalfaStudios y responsable de las redes sociales. Planea estudiar Filosofía, Política y Economía y en su tiempo libre escribe novelas.</p><a class="info-btn blur" href="https://www.instagram.com/diegoescamillalopez/" target="_blank">@diegoescamillalopez</a></article>
+</div>
+</section>
+<section>
+<h2>Nuestro camino</h2>
+<ol class="camino">
+<li class="glass"><h3>Nace CalfaGames</h3><p class="cargo">22 de septiembre de 2023</p><p>Empezamos con una idea clara: un videojuego medieval con una historia larga y épica. El equipo llegó a ser de seis personas.</p></li>
+<li class="glass"><h3>Ântalör: The Kingdoms Wars</h3><p class="cargo">No viable por ahora</p><p>Avanzamos en él hasta ver que no era viable con nuestros recursos. No fue un fracaso: nos hizo cambiar de enfoque.</p></li>
+<li class="glass"><h3>Ghetto - Scape Room</h3><p class="cargo">En pausa</p><p>Un juego planteado desde el principio para adaptarse a nuestras posibilidades reales.</p></li>
+<li class="glass"><h3>The Town: Episode 1</h3><p class="cargo">En pausa</p><p>Supervivencia en un mundo apocalíptico.</p></li>
+<li class="glass"><h3>Urbex Simulator</h3><p class="cargo">En desarrollo, versión alpha</p><p>Lleva al videojuego la exploración urbana. Más ambicioso en lo narrativo y totalmente viable.</p></li>
+</ol>
+<p class="intro">De estos proyectos aplazados hemos aprendido creatividad, programación, diseño, publicidad y márquetin, y a ponernos objetivos realistas.</p>
+</section>
+<section>
+<h2>La familia CalfaStudios</h2>
+<div class="marcas">
+<a class="marca-card glass" href="juegos.html"><h3 class="">CalfaGames</h3><p>Videojuegos.</p></a>
+<a class="marca-card glass" href="https://sites.google.com/view/calfafilms-oscura/inicio" target="_blank"><h3 class="orange">CalfaFilms</h3><p>Cine.</p></a>
+<a class="marca-card glass" href="https://sites.google.com/view/calfaphotos-oscura/inicio" target="_blank"><h3 class="">CalfaPhotos</h3><p>Fotografía.</p></a>
+<div class="marca-card glass"><h3 class="">CalfaExplore</h3><p>En preparación: un proyecto personal e informal sobre nuestro lado aventurero.</p></div>
+</div>
+</section>
+<section class="comunidad glass">
+<h2>¿Hablamos?</h2>
+<div class="btn-container"><a class="info-btn blur" href="mailto:info.calfagames@gmail.com">Escríbenos</a><a class="info-btn blur" href="https://discord.gg/6t7SxFpmcR" target="_blank">Únete al Discord</a></div>
+<p><a class="correo" href="mailto:info.calfagames@gmail.com">info.calfagames@gmail.com</a></p>
+</section>
+</main>
+
+    <!-- Pie de pagina -->
+    <footer>
+        <div class="footer-container">
+        <h3>Stay foolish, stay hungry</h3>
+        <p>· ALBERT MARISTANY BORGE ·</p>
+        <div class="wrapper">
+            <a href="https://www.instagram.com/calfagames?igsh=YmxkN291bm81a2Zx" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@calfagames?_t=ZN-8yA2PRjWYWU&_r=1" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://discord.gg/6t7SxFpmcR" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-discord"></i></a>
+            <a href="#" class="icon confirm-exit"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        </div>
+    </footer>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>CalfaGames - Sobre el proyecto</title>
+        <link rel="icon" href="multimedia/logo-oscuro.png">
+        <script>try{if(localStorage.getItem("tema")==="claro")document.documentElement.classList.add("claro")}catch(e){}</script>
+        <!-- 
+        DOCUMENTATION:
+        Grid System: https://getbootstrap.com/docs/5.3/layout/grid/
+        Carrusel Import: https://swiperjs.com/get-started#use-swiper-from-cdn
+        Carrusel System: https://swiperjs.com/swiper-api -->
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <!-- BOOTSTRAP -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <!-- load styles -->
+        <link rel="stylesheet" href="css/animation-styles.css">
+        <link rel="stylesheet" href="css/style.css">
+
+        <!-- Iconos -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        
+        <!-- Swiper -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+        <!-- Aniamtion library -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Draggable.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+        <!-- load js -->
+        <script src="js/topbar-animation.js" defer></script>
+        <script src="js/carrusel.js" defer></script>
+        <script src="js/animations.js" defer></script>
+
+    </head>
+    <!-- Cuerpo de la web -->
+    <body>
+
+        <!-- cursor -->
+        <div id="cur-dot"></div>
+        <div id="cur-ring"></div>
+
+        <img id="fondo" src="multimedia/Fondo-web.png">
+        <!-- Encabezado -->
+        <header>
+            <div class="contenedor">
+                <img class="solo-oscuro" src="multimedia/header-oscuro.svg"><img class="solo-claro" src="multimedia/header-claro.svg">
+                <div class="glass polygon"></div>
+            </div>
+        </header>
+
+        <!-- La barra ahora vive aquí en el flujo del documento -->
+        <nav class="barra-sticky blur has-menu">
+            <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <a href="index.html"><img class="logo solo-oscuro" src="multimedia/logo-oscuro.png" alt="CalfaGames"><img class="logo solo-claro" src="multimedia/logo-claro.png" alt="CalfaGames"></a>
+            <a href="#">Proyectos</a>
+            <a href="equipo.html">Sobre nosotros</a>
+            <a href="sobre-el-proyecto.html">Sobre el proyecto</a>
+            <div>
+                <a target="_blank" href="https://www.tiktok.com/@calfagames?_t=8oVLF5cfke1&_r=1"><i class="fab fa-tiktok"></i></a>
+                <a target="_blank" href="https://www.instagram.com/calfagames/"><i class="fab fa-instagram"></i></a>
+            </div>
+            <a class="lenguaje" href="#"><img src="multimedia/Bandera.svg"><i class="fas fa-chevron-down"></i></a>
+            <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><i class="fas fa-sun"></i></button>
+        </nav>
+
+        <main>
+            <div class="animated-container">
+                <div class="container">
+                    <h1>¿qué es calfagames?</h1>
+                    <div class="basic-container b">
+                        <p class="reveal-text">CalfaGames es un proyecto creado por dos jóvenes con la <strong>ilusión de emprender</strong> y hacer aquello que se proponen. El objetivo principal del proyecto es <strong>desarrollar videojuegos</strong>, intentando exprimir al máximo nuestros recursos para conseguir la mayor calidad posible. Eso sí, nuestra intención es crear una comunidad en redes sociales alrededor de la marca, no de nuestros videojuegos, y que nuestros seguidores vean a <strong>CalfaGames</strong> como algo <strong>más que simples videojuegos</strong>.</p>
+                        <img class="logo-card solo-oscuro" src="multimedia/logo-oscuro.png" alt="CalfaGames"><img class="logo-card solo-claro" src="multimedia/logo-claro.png" alt="CalfaGames">
+                    </div>
+                </div>
+            </div>
+            <div class="animated-container">
+                <div class="container">
+                    <h1>Nuestro progreso</h1>
+                    <div class="basic-container glass">
+                        <p>CalfaGames nació el 22 de septiembre de 2023 con un videojuego de ambientación medieval, Ântalör: The Kingdoms Wars. Al ver que no era viable con nuestros recursos, pasamos a Ghetto - Scape Room y a The Town: Episode 1, hoy en pausa por una evolución de nuestra visión creativa. Ahora nuestro trabajo se centra en Urbex Simulator, del que iremos desvelando más información. El equipo lo formamos sus dos fundadores.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+
+    <!-- Pie de pagina -->
+    <footer>
+        <div class="footer-container">
+        <h3>Stay foolish, stay hungry</h3>
+        <p>· ALBERT MARISTANY BORGE ·</p>
+        <div class="wrapper">
+            <a href="https://www.instagram.com/calfagames?igsh=YmxkN291bm81a2Zx" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@calfagames?_t=ZN-8yA2PRjWYWU&_r=1" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://discord.gg/6t7SxFpmcR" class="icon confirm-exit" target="_blank"><i class="fa-brands fa-discord"></i></a>
+            <a href="#" class="icon confirm-exit"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        </div>
+    </footer>
+</html>
