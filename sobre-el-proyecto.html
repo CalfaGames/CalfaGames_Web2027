@@ -20,8 +20,8 @@
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
         <!-- load styles -->
-        <link rel="stylesheet" href="css/animation-styles.css">
-        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/animation-styles.css?v=17">
+        <link rel="stylesheet" href="css/style.css?v=17">
 
         <!-- Iconos -->
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -36,9 +36,9 @@
         <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
         <!-- load js -->
-        <script src="js/topbar-animation.js" defer></script>
-        <script src="js/carrusel.js" defer></script>
-        <script src="js/animations.js" defer></script>
+        <script src="js/topbar-animation.js?v=17" defer></script>
+        <script src="js/carrusel.js?v=17" defer></script>
+        <script src="js/animations.js?v=17" defer></script>
 
     </head>
     <!-- Cuerpo de la web -->
@@ -73,25 +73,55 @@
             <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><i class="fas fa-sun"></i></button>
         </nav>
 
-        <main>
-            <div class="animated-container">
-                <div class="container">
-                    <h1>¿qué es calfagames?</h1>
-                    <div class="basic-container b">
-                        <p class="reveal-text">CalfaGames es un proyecto creado por dos jóvenes con la <strong>ilusión de emprender</strong> y hacer aquello que se proponen. El objetivo principal del proyecto es <strong>desarrollar videojuegos</strong>, intentando exprimir al máximo nuestros recursos para conseguir la mayor calidad posible. Eso sí, nuestra intención es crear una comunidad en redes sociales alrededor de la marca, no de nuestros videojuegos, y que nuestros seguidores vean a <strong>CalfaGames</strong> como algo <strong>más que simples videojuegos</strong>.</p>
-                        <img class="logo-card solo-oscuro" src="multimedia/logo-oscuro.png" alt="CalfaGames"><img class="logo-card solo-claro" src="multimedia/logo-claro.png" alt="CalfaGames">
-                    </div>
-                </div>
-            </div>
-            <div class="animated-container">
-                <div class="container">
-                    <h1>Nuestro progreso</h1>
-                    <div class="basic-container glass">
-                        <p>CalfaGames nació el 22 de septiembre de 2023 con un videojuego de ambientación medieval, Ântalör: The Kingdoms Wars. Al ver que no era viable con nuestros recursos, pasamos a Ghetto - Scape Room y a The Town: Episode 1, hoy en pausa por una evolución de nuestra visión creativa. Ahora nuestro trabajo se centra en Urbex Simulator, del que iremos desvelando más información. El equipo lo formamos sus dos fundadores.</p>
-                    </div>
-                </div>
-            </div>
-        </main>
+        <main class="nosotros proyecto">
+<section>
+<p class="lema">No queremos limitarnos a crear juegos. Queremos construir una <b>comunidad</b> que siga de cerca nuestra evolución y viva el proceso con nosotros.</p>
+<div class="bloque glass">
+<img src="multimedia/the-town/2-A.png" alt="Plaza de un pueblo creada por CalfaGames">
+<div><h2>¿Qué es CalfaGames?</h2><p>Un proyecto impulsado por dos jóvenes con la ambición de emprender y convertir sus ideas en realidad.</p><p>Nuestro objetivo principal es desarrollar videojuegos, aprovechando al máximo los recursos que tenemos para alcanzar la mayor calidad posible.</p></div>
+</div>
+</section>
+<section>
+<h2>Lo que buscamos</h2>
+<ul class="pilares">
+<li class="glass"><span class="hex"><i class="fas fa-cube"></i></span><h3>Mundos inmersivos</h3><p>Creados con Unreal Engine, para que entres en ellos y quieras quedarte.</p></li>
+<li class="glass"><span class="hex"><i class="fas fa-crosshairs"></i></span><h3>Habilidad</h3><p>Una jugabilidad donde avanzar depende de lo bien que juegues.</p></li>
+<li class="glass"><span class="hex"><i class="fas fa-book-open"></i></span><h3>Historias</h3><p>Narrativas cargadas de detalle, con algo que descubrir en cada rincón.</p></li>
+<li class="glass"><span class="hex"><i class="fas fa-users"></i></span><h3>Comunidad</h3><p>Compartimos avances y escuchamos opiniones antes de las primeras versiones de prueba.</p></li>
+</ul>
+</section>
+<section>
+<h2>En qué estamos</h2>
+<a class="destacado" href="urbex-simulator.html">
+<img src="multimedia/urbexsimulator/UrbexSimulator.png" alt="Urbex Simulator">
+<div><span class="estado">En desarrollo, versión alpha</span><p>Llevamos al videojuego la exploración urbana, una afición que comparte una gran comunidad. Más ambicioso en lo narrativo y con un desarrollo totalmente viable.</p><span class="info-btn blur">Descubrir Urbex Simulator</span></div>
+</a>
+</section>
+<section>
+<h2>Lo que hemos aprendido</h2>
+<p class="intro">Ântalör, Ghetto y The Town no están descartados, sino aplazados. Cada uno nos ha dejado algo.</p>
+<ul class="roles aprendido"><li>Creatividad</li><li>Programación</li><li>Diseño</li><li>Publicidad</li><li>Márquetin</li><li>Objetivos realistas</li></ul>
+<div class="btn-container"><a class="info-btn blur" href="equipo.html#camino">Ver nuestro camino</a></div>
+</section>
+<section>
+<h2>Hacia dónde vamos</h2>
+<ol class="futuro">
+<li class="glass"><span class="estado">Ahora</span><h3>PC</h3><p>Terminar de dar forma a Urbex Simulator.</p></li>
+<li class="glass"><span class="estado">Más adelante</span><h3>Consolas</h3><p>Dar el salto a plataformas como PlayStation.</p></li>
+<li class="glass"><span class="estado">Siempre</span><h3>Comunidad</h3><p>Que CalfaGames sea algo más que sus videojuegos.</p></li>
+</ol>
+</section>
+<section class="hablemos">
+<h2>¿Hablamos?</h2>
+<p>Cuéntanos qué te parecen nuestros juegos o sigue su desarrollo de cerca.</p>
+<div class="vias">
+<a class="via" href="mailto:info.calfagames@gmail.com"><i class="fas fa-envelope"></i><span><b>Escríbenos</b><small>info.calfagames@gmail.com</small></span></a>
+<a class="via" href="https://discord.gg/DBM5UegzNF" target="_blank"><i class="fab fa-discord"></i><span><b>Únete al Discord</b><small>Habla con la comunidad</small></span></a>
+<a class="via" href="https://www.instagram.com/calfagames/" target="_blank"><i class="fab fa-instagram"></i><span><b>Instagram</b><small>@calfagames</small></span></a>
+<a class="via" href="https://www.tiktok.com/@calfagames" target="_blank"><i class="fab fa-tiktok"></i><span><b>TikTok</b><small>@calfagames</small></span></a>
+</div>
+</section>
+</main>
     </body>
 
     <!-- Pie de pagina -->

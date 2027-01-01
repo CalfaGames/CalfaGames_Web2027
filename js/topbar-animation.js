@@ -1,6 +1,11 @@
 const nav = document.querySelector('nav');
-const marcarNav = () => nav.classList.toggle('active', window.scrollY > 400);
+// La barra se va comprimiendo a medida que bajas: --p va de 0 (arriba) a 1 (comprimida)
+const marcarNav = () => {
+    const recorrido = document.querySelector('header')?.offsetHeight || 500;
+    nav.style.setProperty('--p', Math.min(Math.max(window.scrollY / recorrido, 0), 1).toFixed(3));
+};
 window.addEventListener('scroll', marcarNav, { passive: true });
+window.addEventListener('resize', marcarNav);
 marcarNav();
 
 document.querySelector('.tema')?.addEventListener('click', () => {

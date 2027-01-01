@@ -648,7 +648,8 @@ html.claro .tema i::before { content: "\f186"; } /* luna */
     html.claro .fp-wrap .description p { color: #15182b; }
 }
 html.claro .solo-claro { display: block !important; }
-html.claro footer h3, html.claro footer p, html.claro footer p * { color: #fff !important; }
+html.claro footer h3, html.claro footer p, html.claro footer p * { color: #1A2765 !important; }
+html.claro footer .icon { box-shadow: 0 6px 18px rgba(26,39,101,.18); }
 /* Botones: igual que en oscuro, pero en gris 17,17,17 */
 html.claro .info-btn { color: #111; background-color: rgba(17,17,17,.1); border: 3px solid rgba(17,17,17,.7); }
 html.claro .info-btn:hover, html.claro .info-btn:focus-visible { color: #fff; background-color: rgba(17,17,17,.63); }
@@ -676,7 +677,6 @@ html.claro hr { border-color: #1A2765; }
 html.claro .category { background-color: #1A2765; color: #fff; }
 html.claro strong, html.claro .reveal-text span.highlight strong { color: #1B35AB; }
 html.claro .reveal-text { background: rgba(255,255,255,.82); border-radius: 35px; padding: 24px; }
-html.claro footer { background-color: #1A2765; }
 html.claro footer h3 { color: #fff; }
 @media (hover: hover) { html.claro .fp-wrap .description h2 { color: #5271FF; } html.claro .fp-wrap .description h2.orange { color: #ff6a0f; } }
 
@@ -783,3 +783,73 @@ html.claro .familia .studios { color: #111; }
 .foto { position: relative; width: 100%; max-width: 380px; margin-top: -90px; }
 .foto img { display: block; width: 100%; margin: 0; filter: drop-shadow(0 10px 18px rgba(0,0,0,.6)); transform-origin: 50% 100%; transition: transform .4s ease, filter .4s ease; }
 .persona:hover .foto img { transform: scale(1.09); filter: drop-shadow(3px 0 0 #1B41EF) drop-shadow(-3px 0 0 #1B41EF) drop-shadow(0 0 22px rgba(27,65,239,.75)); }
+
+/* ===== Sobre el proyecto ===== */
+.proyecto ul, .proyecto ol { list-style: none; padding: 0; }
+.lema { max-width: 24ch; margin: 56px auto 72px; text-align: center; font: 300 clamp(26px, 4vw, 46px)/1.35 Montserrat, sans-serif; }
+.lema b { font-weight: 700; color: #5271FF; }
+.bloque { display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; padding: 20px; border-radius: 32px; }
+.bloque img { width: 100%; height: 100%; min-height: 280px; object-fit: cover; border-radius: 22px; }
+.proyecto .bloque h2 { margin: 0 0 20px; text-align: left; margin-inline: 0; font-size: clamp(24px, 3vw, 34px); }
+.bloque p { font-size: 18px; }
+.pilares { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.pilares li { padding: 28px 18px; border-radius: 28px; text-align: center; transition: transform .3s, box-shadow .3s; }
+.pilares li:hover { transform: translateY(-10px); box-shadow: 0 18px 44px rgba(27,65,239,.5); }
+.pilares h3 { font-size: 19px; margin: 18px 0 10px; }
+.hex { display: grid; place-items: center; width: 92px; height: 80px; margin: auto; font-size: 30px; color: #fff; background: linear-gradient(90deg, #1A2765, #1B35AB 50%, #1B41EF); clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); transition: transform .5s; }
+.hex i { color: #fff !important; }
+li:hover .hex { transform: rotateY(360deg); }
+.destacado { display: block; overflow: hidden; border-radius: 32px; color: #fff; background: #07080d; border: 2px solid #1B41EF; box-shadow: 0 0 44px rgba(27,65,239,.4); }
+.destacado:hover { color: #fff; }
+.destacado img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; transition: transform .8s; }
+.destacado:hover img { transform: scale(1.05); }
+.destacado > div { position: relative; padding: 28px; text-align: center; background: #07080d; }
+.destacado p { max-width: 68ch; margin: 16px auto; color: #fff !important; }
+.destacado strong, html.claro .destacado strong { color: #8ea2ff; }
+.aprendido { margin: 28px 0; }
+.aprendido li { font-size: 18px; padding: 12px 22px; border-radius: 18px; }
+.futuro { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.futuro li { padding: 28px 22px; border-radius: 28px; text-align: center; border-top: 5px solid #1A2765; }
+.futuro li:nth-child(2) { border-top-color: #1B35AB; }
+.futuro li:nth-child(3) { border-top-color: #1B41EF; }
+.futuro h3 { margin: 16px 0 10px; font-size: 26px; }
+@media (max-width: 800px) {
+    .bloque, .futuro { grid-template-columns: 1fr; }
+    .pilares { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+    .destacado img { aspect-ratio: 16 / 10; }
+}
+/* Botón del destacado de Urbex: la tarjeta es oscura en los dos temas */
+.destacado .info-btn { display: inline-block; margin-top: 8px; padding-inline: 28px; }
+.destacado .info-btn:hover { color: #000; }
+html.claro .destacado .info-btn { color: #fff; background-color: rgba(255,255,255,.1); border-color: rgba(255,255,255,.7); }
+html.claro .destacado .info-btn:hover { color: #000; background-color: #ffffffa1; }
+/* Cursor de carrusel: cristal transparente con borde azul */
+@media (pointer: fine) {
+    .cur-carrusel #cur-ring, .cur-arrastre #cur-ring { background: rgba(255,255,255,.08); border: 2px solid #5271FF; -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); text-shadow: 0 0 4px rgba(0,0,0,.8); }
+    .cur-carrusel #cur-dot, .cur-arrastre #cur-dot { background: #5271FF; }
+}
+
+/* La barra queda pegada al borde inferior en cualquier resolución */
+header { height: calc(100vh - 100px); height: calc(100svh - 100px); }
+header img { max-height: calc(100svh - 100px); object-fit: fill; }
+
+/* Compresión progresiva de la barra */
+@media (min-width: 801px) {
+    header + nav, nav.barra-sticky {
+        width: calc(100% - (100% - min(1100px, 94%)) * var(--p, 0));
+        height: calc(100px - 20px * var(--p, 0));
+        margin-bottom: calc(20px * var(--p, 0));
+        border-radius: calc(30px * var(--p, 0));
+        box-shadow: 0 0 20px rgba(0, 0, 0, calc(.5 * var(--p, 0)));
+        transition: none;
+    }
+}
+@media (max-width: 800px) {
+    header { height: calc(100svh - 72px); }
+}
+
+/* El punto del cursor, siempre por delante del cristal */
+#cur-dot { z-index: 10001 !important; }
+
+/* Texto del botón de Urbex centrado */
+.destacado .info-btn { display: inline-flex; align-items: center; justify-content: center; line-height: 1; }
