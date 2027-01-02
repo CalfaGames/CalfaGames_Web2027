@@ -1,0 +1,63 @@
+/* Solo se carga en pantallas de hasta 800px: la versión de PC no cambia */
+
+/* Header: líneas arriba y abajo, logo grande y nombre en el centro */
+header { height: calc(100svh - 84px); }
+header .contenedor { height: 100%; flex-direction: column; gap: 3svh; background: url(../multimedia/movil-arriba-oscuro.svg) top / 100% auto no-repeat, url(../multimedia/movil-abajo-oscuro.svg) bottom / 100% auto no-repeat; }
+header .contenedor > img, header .polygon { display: none !important; }
+header .contenedor::before { content: ""; width: min(54vw, 27svh); aspect-ratio: 1; background: url(../multimedia/logo-oscuro.png) center / contain no-repeat; filter: drop-shadow(0 0 28px rgba(27,65,239,.75)); }
+header .contenedor:not(:has(.titulo-header))::after { content: ""; width: 86%; aspect-ratio: 879 / 155; background: url(../multimedia/nombre-movil-oscuro.svg) center / contain no-repeat; }
+.titulo-header { position: static; transform: none; font-size: 10vw; padding: 0 6%; }
+.titulo-header span, .titulo-header b { display: block; }
+html.claro header .contenedor { background-image: url(../multimedia/movil-arriba-claro.svg), url(../multimedia/movil-abajo-claro.svg); }
+html.claro header .contenedor::before { background-image: url(../multimedia/logo-claro.png); }
+html.claro header .contenedor:not(:has(.titulo-header))::after { background-image: url(../multimedia/nombre-movil-claro.svg); }
+
+/* Barra: logo, tema y menú en todas las páginas */
+nav.has-menu { margin-bottom: 12px; }
+nav.has-menu > a:first-of-type { display: flex !important; align-items: center; height: 52px; }
+nav.has-menu .logo { height: 50px; width: auto; }
+nav.has-menu.abierto { max-height: calc(100svh - 24px); overflow-y: auto; }
+nav.has-menu.abierto > a, nav.has-menu.abierto > button { flex-shrink: 0; }
+.menu-btn, .tema { min-width: 44px; min-height: 44px; }
+
+/* Fondo sin deformar */
+#fondo { object-fit: cover; }
+#fondo[src*="urbex" i] { object-fit: contain; background: #000; }
+
+/* Textos y espacios */
+main h1 { font-size: clamp(28px, 9vw, 44px) !important; line-height: 1.15; padding-inline: 8px; }
+.nosotros h2, .hablemos h2 { margin-top: 64px; }
+.comunidad, .hablemos { padding: 28px 16px; }
+.btn-container .info-btn { width: 100%; max-width: 320px; }
+.btn-container a { display: flex; justify-content: center; }
+.btn-container .info-btn { display: flex; align-items: center; justify-content: center; }
+.destacado .info-btn { min-width: 0; height: auto; min-height: 46px; padding: 10px 18px; font-size: 17px; line-height: 1.25; }
+.destacado img { aspect-ratio: 4 / 3; object-fit: contain; background: #000; }
+.lema { margin: 32px auto 48px; }
+.via { padding: 16px; gap: 14px; }
+.via small { font-size: 13px; }
+html.claro header .contenedor > img.solo-claro { display: none !important; }
+
+/* Footer */
+footer { padding: 24px 14px 20px; margin-top: 48px; background-size: cover; }
+.footer-container { padding: 28px 8px; }
+.footer-container:hover { box-shadow: none; }
+footer h3 { font-size: 22px; line-height: 1.25; }
+footer p { font-size: 13px; }
+.wrapper { gap: 12px; flex-wrap: wrap; }
+footer .icon { width: 62px; height: 62px; flex: none; margin: 0; border-bottom: 3px solid #5271FF; }
+footer .icon::before { display: none; }
+
+/* Tarjetas de proyectos: imagen, estado y texto en una sola ficha */
+.flip-grid { width: 100%; padding-inline: 14px; box-sizing: border-box; gap: 24px; }
+.fp-wrap { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; width: 100%; max-width: 480px; height: auto; aspect-ratio: auto; margin: 0 auto; overflow: hidden; border-radius: 24px; background: rgba(18,20,32,.86); border: 2px solid rgba(82,113,255,.45); box-shadow: 0 12px 30px rgba(0,0,0,.35); color: #fff; }
+.fp-wrap .fp-inner { width: 100%; height: auto; aspect-ratio: 16 / 10; flex: none; border-radius: 0; transform: none !important; filter: none !important; }
+.fp-wrap .fp-front { border-radius: 0; }
+.fp-wrap .state { top: 12px; left: 12px; bottom: auto; width: auto; height: auto; max-width: calc(100% - 24px); padding: 6px 12px; border-radius: 10px; background: rgba(26,39,101,.92); font: 600 12px Montserrat, sans-serif; color: #fff; }
+.fp-wrap .description { position: static; width: auto; height: auto; transform: none !important; opacity: 1; padding: 16px 18px; text-shadow: none; }
+.fp-wrap .description h2 { margin: 0 0 8px; font-size: 22px; text-align: left; }
+.fp-wrap .description p { margin: 0; font-size: 15px; line-height: 1.55; color: #fff; }
+.fp-wrap[href]:not([href="#"]) .description::after { content: "Ver más \2192"; display: inline-block; margin-top: 14px; padding: 8px 20px; border-radius: 30px; border: 2px solid #5271FF; font: 600 14px Montserrat, sans-serif; color: #fff; }
+html.claro .fp-wrap { background: rgba(255,255,255,.9); }
+html.claro .fp-wrap .description p, html.claro .fp-wrap .description p:last-child { color: #15182b; }
+html.claro .fp-wrap[href]:not([href="#"]) .description::after { color: #1A2765; }
