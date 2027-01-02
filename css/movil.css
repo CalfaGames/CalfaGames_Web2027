@@ -61,3 +61,11 @@ footer .icon::before { display: none; }
 html.claro .fp-wrap { background: rgba(255,255,255,.9); }
 html.claro .fp-wrap .description p, html.claro .fp-wrap .description p:last-child { color: #15182b; }
 html.claro .fp-wrap[href]:not([href="#"]) .description::after { color: #1A2765; }
+
+/* Textos puestos desde CSS, por idioma */
+html[lang="ca"] .fp-wrap[href]:not([href="#"]) .description::after { content: "Veure més \2192"; }
+html[lang="en"] .fp-wrap[href]:not([href="#"]) .description::after { content: "See more \2192"; }
+html[lang="ca"] header .contenedor:not(:has(.titulo-header))::after { background-image: url(../multimedia/nombre-movil-oscuro-ca.svg); }
+html.claro[lang="ca"] header .contenedor:not(:has(.titulo-header))::after { background-image: url(../multimedia/nombre-movil-claro-ca.svg); }
+html[lang="en"] header .contenedor:not(:has(.titulo-header))::after { background-image: url(../multimedia/nombre-movil-oscuro-en.svg); }
+html.claro[lang="en"] header .contenedor:not(:has(.titulo-header))::after { background-image: url(../multimedia/nombre-movil-claro-en.svg); }

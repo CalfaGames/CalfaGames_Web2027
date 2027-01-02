@@ -28,9 +28,14 @@ if (dot && ring) {
     ['pointerup', 'pointercancel'].forEach(t => window.addEventListener(t, soltar, true));
     window.addEventListener('blur', soltar);
 
-    document.querySelectorAll('a, .fp-wrap, .mo-card, .ma-card, .ti-card, .dr-card').forEach(el => {
-        el.addEventListener('mouseenter', () => gsap.to(ring, { scale: 2,   opacity: .5, duration: .25 }));
-        el.addEventListener('mouseleave', () => gsap.to(ring, { scale: 1,   opacity: 1,  duration: .25 }));
+    // Delegación: vale también para lo que se crea después (selector de idioma)
+    const interactivo = 'a, button, .fp-wrap, .pilares li, .futuro li, .camino li > div, .persona, .marca-card, .via, .info-btn, .swiper-pagination-bullet';
+    let grande = false;
+    document.addEventListener('pointerover', e => {
+        const si = !!e.target.closest(interactivo) && !e.target.closest('.swiper');
+        if (si === grande) return;
+        grande = si;
+        gsap.to(ring, { scale: si ? 2 : 1, opacity: si ? .5 : 1, duration: .25 });
     });
 }
 

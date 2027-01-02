@@ -853,3 +853,18 @@ header img { max-height: calc(100svh - 100px); object-fit: fill; }
 
 /* Texto del botón de Urbex centrado */
 .destacado .info-btn { display: inline-flex; align-items: center; justify-content: center; line-height: 1; }
+
+/* Selector de idioma */
+nav .idioma { position: relative; }
+.idioma button { display: flex; align-items: center; gap: 10px; background: none; border: 0; color: #fff; padding: 8px; font: 500 15px Montserrat, sans-serif; }
+.idioma img { width: 36px; height: 24px; object-fit: cover; border-radius: 4px; }
+.idioma-lista { position: absolute; top: calc(100% + 8px); right: 0; display: flex; flex-direction: column; padding: 8px; min-width: 160px; border-radius: 18px; background: rgba(16,18,28,.97); border: 1px solid rgba(82,113,255,.5); box-shadow: 0 12px 30px rgba(0,0,0,.45); z-index: 20; }
+.idioma-lista[hidden] { display: none; }
+.idioma.arriba .idioma-lista { top: auto; bottom: calc(100% + 8px); }
+.idioma-lista button { border-radius: 10px; white-space: nowrap; }
+.idioma-lista button:hover { background: rgba(82,113,255,.3); }
+html.claro .idioma-actual { color: #15182b; }
+@media (max-width: 800px) {
+    nav .idioma-lista, nav .idioma.arriba .idioma-lista { position: static; }
+    nav.has-menu.abierto > .idioma { flex-direction: column; align-items: center; flex-shrink: 0; }
+}
